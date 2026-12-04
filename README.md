@@ -90,6 +90,18 @@ cd CKA-Certification-Course-2025/Day1
 - **Day-45**: [Pull Private Images in Kubernetes with imagePullSecrets & ServiceAccount](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2045)
 - **Day-46**: [Pod Priority, PriorityClass, and Preemption in Kubernetes](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2046#day-46-pod-priority-priorityclass-and-preemption-in-kubernetes--cka-course-2025)
 - **Day-47**: [Kubernetes Network Policies Explained with Real-World Demo](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2047)
+- **Day-48**: [Kubernetes DNS Explained | CKA Course 2025](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2048)
+- **Day-49**: [MASTER Kubernetes Ingress | PART 1 | What, Why & Real-World Flow of Ingress | CKA 2025](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2049)
+- **Day-50**: [MASTER Kubernetes Ingress | PART 2 | Path-Based Routing on Amazon EKS with AWS ALB | CKA 2025](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2050)
+- **Day-51**: [MASTER Kubernetes Ingress | PART 3 | TLS & Subdomain Routing on EKS with AWS ALB | CKA 2025](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2051)
+- **Day-52**: [Kubernetes Gateway API Deep Dive | Part 1 | GatewayClass, Gateway & Routes | CKA Course 2025](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2052)
+- **Day-53**: [Kubernetes Gateway API Demo | Part 2 | NGINX Gateway Fabric | CKA Course 2025](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2053)
+- **Day-54**: [Build a Multi-Node Kubernetes Cluster with kubeadm + Calico Operator | CKA Course 2025](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2054)
+- **Day-55**: [Upgrade a Multi-Node Kubernetes Cluster with kubeadm | CKA Course 2025](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2055)
+- **Day-56**: [Kubernetes Monitoring & Logging Explained | CKA Course 2025](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2056)
+- **Day-57**: [Kubernetes Control Plane Troubleshooting Guide | CKA Course 2025](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2057)
+- **Day-58**: [Kubernetes Data Plane Troubleshooting Guide | CKA Course 2025](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2058)
+- **Day-59**: [Kubernetes JSONPath with kubectl | CKA 2025](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2059)
   
 ##  Stay Connected!  
 
