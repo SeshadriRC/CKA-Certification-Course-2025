@@ -1,0 +1,42 @@
+# eks-cluster.yaml
+
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: observability
+  region: us-east-1
+
+# Availability zones for the EKS cluster
+availabilityZones:
+  - us-east-1a
+  - us-east-1b
+
+# Enable IAM OIDC provider
+iam:
+  withOIDC: true
+
+# Create managed worker nodes
+managedNodeGroups:
+  - name: observability-ng-private
+    instanceType: t3.medium
+
+    # Node scaling configuration
+    desiredCapacity: 2
+    minSize: 2
+    maxSize: 3
+
+    # EBS volume size in GB
+    volumeSize: 20
+
+    # Deploy worker nodes in private subnets
+    privateNetworking: true
+
+    # IAM permissions for worker nodes
+    iam:
+      withAddonPolicies:
+        autoScaler: true
+        externalDNS: true
+        imageBuilder: true
+        appMesh: true
+        albIngress: true
